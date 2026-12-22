@@ -58,3 +58,11 @@ with n, quitting, letters in the C locale, symbols in C.UTF-8, 80x24 and
 a resize to 120x40. Windows: cross-built in Docker, started under Wine
 (deals, takes a move, quits); its drawing under Wine inside tmux not
 judged. macOS: not built here.
+
+## Windows ARM64
+
+- 2.15-av.2 adds a native Windows ARM64 build (aarch64-pc-windows-gnu),
+  cross-built like the x64 one, with llvm-mingw 20261202 (pinned by
+  sha256) in place of apt's MinGW-w64; no source change.
+- macOS archives in 2.15-av.2 are carried over unchanged from 2.15-av.1 (Mac
+  runners oversubscribed; no Mac-side change).
